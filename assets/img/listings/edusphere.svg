@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <circle cx="680" cy="90" r="140" fill="#38bdf8" opacity="0.18"/>
+  <circle cx="110" cy="390" r="120" fill="#38bdf8" opacity="0.14"/>
+  <rect x="64" y="120" width="84" height="10" rx="5" fill="#38bdf8"/>
+  <text x="64" y="210" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="48" font-weight="800" letter-spacing="1">EDUSPHERE</text>
+  <text x="64" y="262" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="600" letter-spacing="3">ACADEMY & CERTIFICATIONS</text>
+  <rect x="64" y="315" width="210" height="44" rx="22" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.35"/>
+  <text x="169" y="343" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="600">Verified Partner</text>
+</svg>

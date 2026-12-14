@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="TechHub Logo">
+  <defs>
+    <linearGradient id="thBg" gradientUnits="userSpaceOnUse" x1="16" y1="16" x2="496" y2="496">
+      <stop offset="0%" stop-color="#171715"/>
+      <stop offset="100%" stop-color="#080807"/>
+    </linearGradient>
+    <linearGradient id="thAccent" gradientUnits="userSpaceOnUse" x1="128" y1="210" x2="384" y2="365">
+      <stop offset="0%" stop-color="#E5A95D"/>
+      <stop offset="100%" stop-color="#C4823A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Editorial Badge -->
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#thBg)"/>
+  <rect x="26" y="26" width="460" height="460" rx="98" fill="none" stroke="#EEF2D3" stroke-opacity="0.25" stroke-width="6"/>
+
+  <!-- Subtle Hexagonal Hub Frame -->
+  <polygon points="256,70 416,162 416,350 256,442 96,350 96,162"
+           fill="none" stroke="#C4823A" stroke-opacity="0.34" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- Interlocking Hub Bridge ("H" Pillars + Crossbar) -->
+  <line x1="146" y1="226" x2="146" y2="358" stroke="url(#thAccent)" stroke-width="40" stroke-linecap="round"/>
+  <line x1="366" y1="226" x2="366" y2="358" stroke="url(#thAccent)" stroke-width="40" stroke-linecap="round"/>
+  <line x1="146" y1="292" x2="366" y2="292" stroke="url(#thAccent)" stroke-width="34" stroke-linecap="round"/>
+
+  <!-- Top Editorial "T" Crossbar & Pillar -->
+  <rect x="120" y="136" width="272" height="46" rx="23" fill="#EEF2D3"/>
+  <rect x="233" y="156" width="46" height="226" rx="23" fill="#EEF2D3"/>
+
+  <!-- Central TechHub Core Node -->
+  <circle cx="256" cy="292" r="34" fill="#0B0B0B" stroke="#EEF2D3" stroke-width="12"/>
+  <circle cx="256" cy="292" r="13" fill="#E5A95D"/>
+
+  <!-- Precision Terminal Dots -->
+  <circle cx="146" cy="159" r="11" fill="#C4823A"/>
+  <circle cx="366" cy="159" r="11" fill="#C4823A"/>
+</svg>
